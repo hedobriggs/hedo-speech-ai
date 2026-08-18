@@ -1,4 +1,4 @@
----
+--
 
 Local Speech-to-Text with Whisper (Mac Setup Guide)
 A simple, offline speech-to-text pipeline using OpenAI's Whisper model, running entirely on your Mac - no internet required after setup, no data leaving your machine.
