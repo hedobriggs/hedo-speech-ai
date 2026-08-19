@@ -204,7 +204,7 @@ HTML_PAGE = """
 <body>
 
 <div class="card">
-  <h1>🎙️ Hedo-Briggs Whisper Transcriber</h1>
+  <h1>🎙️ Hedo-Briggs Transcriber</h1>
   <p class="subtitle">Drop an audio or video file. Transcribed entirely on your Mac — nothing leaves your device.</p>
 
   <div class="dropzone" id="dropzone">
